@@ -1,0 +1,25 @@
+{
+  "slug": "SGS303",
+  "name": "SGS 303",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/SGS303",
+  "manualUrl": "https://github.com/warrior-audio-labs/SGS303",
+  "sourceUrl": "https://github.com/warrior-audio-labs/SGS303",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "SGS303",
+      "name": "SGS 303",
+      "description": "Dual Arbitrary Function Generator \u2014 16-stage dual voltage sequencer and arbitrary waveform generator, in the Buchla 250e manner, accessible for RackAccess.",
+      "tags": [
+        "Sequencer",
+        "Utility"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "plugin": "SGS303",
+  "model": "SGS303",
+  "version": "2.0.0",
+  "params": [
+    {
+      "id": 0,
+      "value": 0.0
+    },
+    {
+      "id": 1,
+      "value": 0.0
+    },
+    {
+      "id": 2,
+      "value": 0.0
+    },
+    {
+      "id": 3,
+      "value": 0.6
+    },
+    {
+      "id": 4,
+      "value": 0.0
+    },
+    {
+      "id": 5,
+      "value": 0.0
+    },
+    {
+      "id": 6,
+      "value": 0.0
+    },
+    {
+      "id": 7,
+      "value": 0.0
+    },
+    {
+      "id": 8,
+      "value": 0.0
+    },
+    {
+      "id": 9,
+      "value": 0.0
+    },
+    {
+      "id": 10,
+      "value": 0.0
+    },
+    {
+      "id": 11,
+      "value": 0.0
+    },
+    {
+      "id": 12,
+      "value": 0.0
+    },
+    {
+      "id": 13,
+      "value": 0.0
+    },
+    {
+      "id": 14,
+      "value": 0.0
+    },
+    {
+      "id": 15,
+      "value": 1.0
+    },
+    {
+      "id": 16,
+      "value": 0.0
+    },
+    {
+      "id": 17,
+      "value": 15.0
+    },
+    {
+      "id": 18,
+      "value": 0.0
+    },
+    {
+      "id": 19,
+      "value": 0.0
+    },
+    {
+      "id": 20,
+      "value": 15.0
+    },
+    {
+      "id": 21,
+      "value": 0.0
+    },
+    {
+      "id": 22,
+      "value": 0.0
+    },
+    {
+      "id": 23,
+      "value": 1.0
+    },
+    {
+      "id": 24,
+      "value": 0.0
+    },
+    {
+      "id": 25,
+      "value": 6.0
+    },
+    {
+      "id": 26,
+      "value": 0.0
+    },
+    {
+      "id": 27,
+      "value": 0.0
+    }
+  ],
+  "data": {
+    "running": false,
+    "stages": [
+      {
+        "voltAPos": 0.0,
+        "voltBPos": 0.12000000000000002,
+        "timePos": 0.6,
+        "pulse1": true,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.02,
+        "voltBPos": 0.14,
+        "timePos": 0.6,
+        "pulse1": false,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.04,
+        "voltBPos": 0.16,
+        "timePos": 0.6,
+        "pulse1": false,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.07,
+        "voltBPos": 0.19,
+        "timePos": 0.6,
+        "pulse1": false,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.09,
+        "voltBPos": 0.21000000000000002,
+        "timePos": 0.6,
+        "pulse1": true,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.12000000000000002,
+        "voltBPos": 0.24000000000000005,
+        "timePos": 0.6,
+        "pulse1": false,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.09,
+        "voltBPos": 0.21000000000000002,
+        "timePos": 0.6,
+        "pulse1": false,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.07,
+        "voltBPos": 0.19,
+        "timePos": 0.6,
+        "pulse1": false,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.0,
+        "voltBPos": 0.12000000000000002,
+        "timePos": 0.6,
+        "pulse1": true,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.02,
+        "voltBPos": 0.14,
+        "timePos": 0.6,
+        "pulse1": false,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.04,
+        "voltBPos": 0.16,
+        "timePos": 0.6,
+        "pulse1": false,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.07,
+        "voltBPos": 0.19,
+        "timePos": 0.6,
+        "pulse1": false,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.09,
+        "voltBPos": 0.21000000000000002,
+        "timePos": 0.6,
+        "pulse1": true,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.12000000000000002,
+        "voltBPos": 0.24000000000000005,
+        "timePos": 0.6,
+        "pulse1": false,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.14,
+        "voltBPos": 0.26,
+        "timePos": 0.6,
+        "pulse1": false,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      },
+      {
+        "voltAPos": 0.12000000000000002,
+        "voltBPos": 0.24000000000000005,
+        "timePos": 0.6,
+        "pulse1": false,
+        "pulse2": false,
+        "voltSource": 0,
+        "timeSource": 0
+      }
+    ]
+  }
+}
